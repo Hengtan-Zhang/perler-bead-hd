@@ -1,0 +1,4 @@
+interface:
+  display_name: "Perler Bead HD"
+  short_description: "Convert authorized bead charts into exact solid-color pixel grids and clean previews"
+  default_prompt: "Use $perler-bead-hd to turn this bead-chart screenshot into a clean solid-color 104x104 pattern."

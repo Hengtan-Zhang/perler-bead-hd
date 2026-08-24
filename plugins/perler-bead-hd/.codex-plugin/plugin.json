@@ -1,0 +1,35 @@
+{
+  "name": "perler-bead-hd",
+  "version": "1.0.0",
+  "description": "Convert authorized bead-chart images into exact solid-color pixel grids and clean previews.",
+  "author": {
+    "name": "Perler Bead HD",
+    "url": "https://github.com/Hengtan-Zhang"
+  },
+  "homepage": "https://github.com/Hengtan-Zhang/perler-bead-hd",
+  "repository": "https://github.com/Hengtan-Zhang/perler-bead-hd",
+  "keywords": [
+    "perler-bead",
+    "fuse-bead",
+    "pixel-art",
+    "bead-pattern",
+    "拼豆"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Perler Bead HD",
+    "shortDescription": "Turn bead-chart images into exact solid-color pixel grids",
+    "longDescription": "Reconstruct user-owned or authorized fuse-bead and perler-bead chart images at an exact target grid size, defaulting to 104×104. Preserve the visible subject, remove in-cell codes, bead-hole artifacts, grid annotations, and screenshot UI, then deliver a solid-color PNG and nearest-neighbor previews. Copyright and attribution marks are preserved.",
+    "developerName": "Perler Bead HD",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/Hengtan-Zhang/perler-bead-hd",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Convert this bead-chart screenshot into a clean 104×104 pixel pattern.",
+      "Preserve the subject and remove in-cell codes, bead holes, and screenshot UI.",
+      "Create a solid-color perler-bead PNG and a nearest-neighbor preview."
+    ],
+    "brandColor": "#F05291",
+    "logo": "./assets/logo.png"
+  }
+}

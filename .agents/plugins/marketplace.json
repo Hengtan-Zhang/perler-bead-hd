@@ -1,0 +1,20 @@
+{
+  "name": "perler-bead-hd",
+  "interface": {
+    "displayName": "Perler Bead HD"
+  },
+  "plugins": [
+    {
+      "name": "perler-bead-hd",
+      "source": {
+        "source": "local",
+        "path": "./plugins/perler-bead-hd"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
