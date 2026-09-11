@@ -9,7 +9,7 @@ Perler Bead HD is a skills-only Codex/ChatGPT plugin that converts user-owned or
 Add this repository as a plugin marketplace:
 
 ```powershell
-codex plugin marketplace add Hengtan-Zhang/perler-bead-hd
+codex plugin marketplace add ByteFoundryLab/perler-bead-hd
 ```
 Restart the Codex/ChatGPT desktop app if prompted, open the plugin marketplace named **Perler Bead HD**, and install **perler-bead-hd**.
 

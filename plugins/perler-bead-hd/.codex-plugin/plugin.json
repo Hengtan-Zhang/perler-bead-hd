@@ -4,10 +4,10 @@
   "description": "Convert authorized bead-chart images into exact solid-color pixel grids and clean previews.",
   "author": {
     "name": "Perler Bead HD",
-    "url": "https://github.com/Hengtan-Zhang"
+    "url": "https://github.com/ByteFoundryLab"
   },
-  "homepage": "https://github.com/Hengtan-Zhang/perler-bead-hd",
-  "repository": "https://github.com/Hengtan-Zhang/perler-bead-hd",
+  "homepage": "https://github.com/ByteFoundryLab/perler-bead-hd",
+  "repository": "https://github.com/ByteFoundryLab/perler-bead-hd",
   "keywords": [
     "perler-bead",
     "fuse-bead",
@@ -22,7 +22,7 @@
     "longDescription": "Reconstruct user-owned or authorized fuse-bead and perler-bead chart images at an exact target grid size, defaulting to 104×104. Preserve the visible subject, remove in-cell codes, bead-hole artifacts, grid annotations, and screenshot UI, then deliver a solid-color PNG and nearest-neighbor previews. Copyright and attribution marks are preserved.",
     "developerName": "Perler Bead HD",
     "category": "Productivity",
-    "websiteURL": "https://github.com/Hengtan-Zhang/perler-bead-hd",
+    "websiteURL": "https://github.com/ByteFoundryLab/perler-bead-hd",
     "capabilities": [],
     "defaultPrompt": [
       "Convert this bead-chart screenshot into a clean 104×104 pixel pattern.",

@@ -2,7 +2,7 @@
 
 Perler Bead HD converts user-owned or authorized fuse-bead chart screenshots and photos into clean, exact-size solid-color pixel assets. The default formal output is a `104×104` RGB PNG, accompanied by a nearest-neighbor preview and an optional counting-grid preview.
 
-Source and installation instructions: https://github.com/Hengtan-Zhang/perler-bead-hd
+Source and installation instructions: https://github.com/ByteFoundryLab/perler-bead-hd
 
 ## Use it
 
